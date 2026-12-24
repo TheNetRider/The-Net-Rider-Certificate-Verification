@@ -1,14 +1,14 @@
 
 /* =========================================
-   THE NET RIDER - PREMIUM RED NAVY FOOTER
-   Deep Navy | Crimson Red | Silver | White
+   THE NET RIDER
+   PREMIUM NAVY & CRIMSON FOOTER
 ========================================= */
 
 .nr-footer {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding: 78px 6% 0;
+    padding: 72px 5% 0;
     color: #FFFFFF;
 
     background:
@@ -38,7 +38,9 @@
     box-sizing: border-box;
 }
 
-/* Background Glow */
+/* =========================================
+   BACKGROUND EFFECTS
+========================================= */
 
 .nr-footer-glow {
     position: absolute;
@@ -49,6 +51,7 @@
     left: 35%;
 
     background: rgba(196, 61, 77, 0.17);
+
     filter: blur(110px);
     border-radius: 50%;
     pointer-events: none;
@@ -61,8 +64,10 @@
     content: "";
     position: absolute;
     z-index: -1;
+
     width: 350px;
     height: 350px;
+
     border: 1px solid rgba(184, 197, 204, 0.10);
     border-radius: 50%;
     pointer-events: none;
@@ -78,116 +83,194 @@
     left: -120px;
 }
 
-/* Main Layout */
+/* =========================================
+   MAIN FOOTER LAYOUT
+========================================= */
 
 .nr-footer-main {
     position: relative;
     z-index: 1;
-    max-width: 1400px;
+
+    width: 100%;
+    max-width: 1450px;
     margin: auto;
 
     display: grid;
-    grid-template-columns: 1.5fr 0.8fr 1fr 1.2fr;
-    gap: 55px;
 
-    padding-bottom: 60px;
+    grid-template-columns:
+        1.4fr
+        0.8fr
+        1fr
+        1.15fr;
+
+    gap: 45px;
+    padding-bottom: 55px;
 }
 
-/* Brand */
+/* =========================================
+   BRAND SECTION
+========================================= */
+
+.nr-footer-brand {
+    min-width: 0;
+}
+
+/* Logo Container */
 
 .nr-footer-logo {
     display: inline-flex;
     align-items: center;
-    gap: 13px;
-    text-decoration: none;
+    justify-content: flex-start;
+
+    gap: 10px;
+
+    width: fit-content;
+    max-width: 100%;
+
     margin-bottom: 22px;
+
+    text-decoration: none;
+    background: transparent;
 }
+
+/* Logo */
 
 .nr-footer-logo-img {
-    width: 58px;
-    height: 58px;
+    display: block;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 125px;
+    height: 88px;
 
-    background: rgba(255, 255, 255, 0.07);
-    border: 1px solid rgba(184, 197, 204, 0.35);
-    border-radius: 13px;
+    flex: 0 0 125px;
 
-    overflow: hidden;
-    transition: 0.4s ease;
-
-    box-shadow:
-        0 5px 18px rgba(0, 0, 0, 0.15),
-        inset 0 1px 0 rgba(255, 255, 255, 0.10);
-}
-
-.nr-footer-logo-img img {
-    width: 88%;
-    height: 88%;
     object-fit: contain;
-    transition: transform 0.4s ease;
+    object-position: center;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
 }
 
 .nr-footer-logo:hover .nr-footer-logo-img {
-    transform: translateY(-4px);
-    border-color: #D98791;
+    transform: translateY(-3px) scale(1.04);
 
-    box-shadow:
-        0 8px 25px rgba(196, 61, 77, 0.22),
-        0 0 18px rgba(196, 61, 77, 0.15);
+    filter:
+        drop-shadow(
+            0 5px 12px rgba(196, 61, 77, 0.30)
+        );
 }
 
-.nr-footer-logo:hover img {
-    transform: scale(1.08);
+/* Logo Text */
+
+.nr-footer-logo-text {
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+    justify-content: center;
+
+    min-width: 0;
 }
 
 .nr-footer-brand-name {
     display: block;
+
     color: #FFFFFF;
-    font-size: 17px;
+
+    font-size: 23px;
     font-weight: 800;
-    letter-spacing: 1.4px;
+
+    line-height: 1.2;
+    letter-spacing: 0.8px;
+
+    white-space: nowrap;
+
+    transition: text-shadow 0.3s ease;
 }
 
-.nr-footer-logo small {
+/* Institute Tagline */
+
+.nr-footer-logo-text small {
     display: block;
-    color: #B8C5CC;
+
+    color: #D98791;
+
     font-size: 9px;
-    letter-spacing: 2px;
-    margin-top: 5px;
+    font-weight: 750;
+
+    line-height: 1.6;
+    letter-spacing: 1.5px;
+
+    margin-top: 7px;
+
+    white-space: normal;
+
+    transition: color 0.3s ease;
 }
+
+.nr-footer-logo:hover .nr-footer-brand-name {
+    text-shadow:
+        0 0 12px rgba(217, 135, 145, 0.2);
+}
+
+.nr-footer-logo:hover .nr-footer-logo-text small {
+    color: #E5A0A8;
+}
+
+/* Brand Description */
 
 .nr-footer-brand > p {
-    max-width: 310px;
+    max-width: 340px;
+
     color: #B8C5CC;
+
     font-size: 13px;
     line-height: 1.9;
+
     margin-bottom: 23px;
 }
 
-/* Tagline */
+/* Main Brand Tagline */
 
 .nr-footer-tagline {
     display: flex;
-    align-items: center;
-    gap: 9px;
+    align-items: flex-start;
 
-    color: #E5EBEF;
-    font-size: 12px;
-    font-weight: 600;
+    gap: 10px;
+
+    max-width: 340px;
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    line-height: 1.8;
+    letter-spacing: 0.2px;
 }
 
 .nr-footer-tagline svg {
-    color: #D98791;
+    color: #E58A94;
+
     flex-shrink: 0;
+    margin-top: 3px;
 }
 
-/* Section Headings */
+/* =========================================
+   SECTION HEADINGS
+========================================= */
 
 .nr-footer-main h3 {
     position: relative;
+
     color: #FFFFFF;
 
     font-size: 15px;
@@ -199,7 +282,9 @@
 
 .nr-footer-main h3::after {
     content: "";
+
     position: absolute;
+
     bottom: 0;
     left: 0;
 
@@ -214,6 +299,7 @@
     );
 
     border-radius: 5px;
+
     transition: width 0.35s ease;
 }
 
@@ -221,24 +307,31 @@
     width: 75px;
 }
 
-/* Quick Links */
+/* =========================================
+   QUICK LINKS & PLATFORM
+========================================= */
 
 .nr-footer-links {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+
+    min-width: 0;
 }
 
 .nr-footer-links a {
     display: inline-flex;
+
     align-items: center;
     gap: 9px;
 
     color: #B8C5CC;
+
     font-size: 13px;
     text-decoration: none;
 
     margin-bottom: 16px;
+
     transition: 0.3s ease;
 }
 
@@ -250,34 +343,51 @@
 .nr-footer-links a svg {
     color: #D66B78;
     flex-shrink: 0;
+
     transition: 0.3s ease;
 }
 
 .nr-footer-links a:hover svg {
     color: #FFFFFF;
-    filter: drop-shadow(0 0 5px rgba(196, 61, 77, 0.8));
+
+    filter:
+        drop-shadow(
+            0 0 5px rgba(196, 61, 77, 0.8)
+        );
 }
 
-/* Contact */
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.nr-footer-contact {
+    min-width: 0;
+}
 
 .nr-footer-contact > p {
     color: #B8C5CC;
+
     font-size: 13px;
     line-height: 1.8;
+
     margin-bottom: 20px;
 }
 
 .nr-footer-contact > a:not(.nr-footer-contact-btn) {
     display: flex;
+
     align-items: center;
     gap: 10px;
 
     color: #DCE4E9;
+
     font-size: 12px;
     text-decoration: none;
 
     margin-bottom: 18px;
+
     transition: 0.3s ease;
+
     overflow-wrap: anywhere;
 }
 
@@ -291,16 +401,22 @@
     flex-shrink: 0;
 }
 
-/* Premium Contact Button */
+/* =========================================
+   CONTACT BUTTON
+========================================= */
 
 .nr-footer-contact-btn {
     position: relative;
+
     display: inline-flex;
+
     align-items: center;
     justify-content: center;
+
     gap: 10px;
 
     padding: 13px 19px;
+
     overflow: hidden;
 
     color: #FFFFFF;
@@ -317,15 +433,22 @@
 
     font-size: 12px;
     font-weight: 800;
+
     text-decoration: none;
 
-    box-shadow: 0 8px 22px rgba(168, 50, 67, 0.25);
+    box-shadow:
+        0 8px 22px rgba(168, 50, 67, 0.25);
+
     transition: 0.35s ease;
 }
 
+/* Button Shine */
+
 .nr-footer-contact-btn::before {
     content: "";
+
     position: absolute;
+
     top: -50%;
     left: -120%;
 
@@ -356,39 +479,51 @@
         0 0 18px rgba(196, 61, 77, 0.15);
 }
 
-/* Bottom Bar */
+/* =========================================
+   BOTTOM BAR
+========================================= */
 
 .nr-footer-bottom {
     position: relative;
     z-index: 1;
 
-    max-width: 1400px;
+    width: 100%;
+    max-width: 1450px;
+
     min-height: 78px;
+
     margin: auto;
 
     border-top: 1px solid rgba(184, 197, 204, 0.17);
 
     display: flex;
+
     align-items: center;
     justify-content: space-between;
+
     gap: 20px;
 }
 
 .nr-footer-bottom p {
     color: #AAB9C2;
+
     font-size: 12px;
+
     margin: 0;
 }
 
 .nr-footer-bottom-tagline {
-    letter-spacing: 0.5px;
+    color: #D98791 !important;
+
+    font-size: 12px;
+    font-weight: 650;
+
+    letter-spacing: 0.7px;
 }
 
-.nr-footer-bottom p span {
-    color: #D98791;
-}
-
-/* Animations */
+/* =========================================
+   ANIMATIONS
+========================================= */
 
 @keyframes footerGlow {
     from {
@@ -402,44 +537,105 @@
     }
 }
 
-/* Tablet */
+/* =========================================
+   TABLET
+========================================= */
 
 @media (max-width: 1050px) {
+
     .nr-footer-main {
         grid-template-columns: 1.3fr 1fr;
-        gap: 45px;
+        gap: 40px;
     }
+
 }
 
-/* Mobile */
+/* =========================================
+   MOBILE
+========================================= */
 
 @media (max-width: 600px) {
+
     .nr-footer {
         padding: 55px 7% 0;
     }
 
     .nr-footer-main {
         grid-template-columns: 1fr;
+
         gap: 35px;
+
         padding-bottom: 40px;
     }
 
-    .nr-footer-bottom {
-        padding: 20px 0;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: center;
-        gap: 10px;
+    .nr-footer-logo {
+        gap: 8px;
+    }
+
+    .nr-footer-logo-img {
+        width: 100px;
+        height: 72px;
+
+        flex-basis: 100px;
+    }
+
+    .nr-footer-brand-name {
+        font-size: 19px;
+        letter-spacing: 0.5px;
+    }
+
+    .nr-footer-logo-text small {
+        font-size: 8px;
+        letter-spacing: 1.2px;
     }
 
     .nr-footer-brand > p {
         max-width: 100%;
     }
+
+    .nr-footer-bottom {
+        padding: 20px 0;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+        justify-content: center;
+
+        gap: 10px;
+    }
+
 }
 
-/* Reduced Motion */
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .nr-footer-logo-img {
+        width: 82px;
+        height: 65px;
+
+        flex-basis: 82px;
+    }
+
+    .nr-footer-brand-name {
+        font-size: 17px;
+    }
+
+    .nr-footer-logo-text small {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
     .nr-footer-glow {
         animation: none;
     }
@@ -450,4 +646,5 @@
         transition: none !important;
         animation: none !important;
     }
+
 }
