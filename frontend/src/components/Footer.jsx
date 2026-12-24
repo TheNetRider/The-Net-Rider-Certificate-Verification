@@ -1,7 +1,8 @@
 
 import { Link } from "react-router-dom";
+
 import {
-    ShieldCheck,
+    Sparkles,
     Mail,
     Phone,
     ArrowUpRight,
@@ -23,32 +24,36 @@ function Footer() {
 
                     <Link to="/" className="nr-footer-logo">
 
-                        <div className="nr-footer-logo-img">
-                            <img
-                                src="/logo.png"
-                                alt="The Net Rider Logo"
-                            />
-                        </div>
+                        <img
+                            src="/logo.png"
+                            alt="The Net Rider Logo"
+                            className="nr-footer-logo-img"
+                        />
 
-                        <div>
+                        <div className="nr-footer-logo-text">
+
                             <span className="nr-footer-brand-name">
                                 THE NET RIDER
                             </span>
 
-                            <small>LEARN • BUILD • GROW</small>
+                            <small>
+                                LEARN • INNOVATE • EXCEL
+                            </small>
+
                         </div>
 
                     </Link>
 
                     <p>
-                        A reliable platform for secure certificate
-                        verification. Verify credentials with
-                        confidence and trust.
+                        A journey of learning, technology
+                        and innovation.
                     </p>
 
                     <div className="nr-footer-tagline">
-                        <ShieldCheck size={18} />
-                        <span>Every Certificate. A Trusted Proof.</span>
+                        <Sparkles size={16} />
+                        <span>
+                            Inspiring Tomorrow Through Technology.
+                        </span>
                     </div>
 
                 </div>
@@ -56,7 +61,7 @@ function Footer() {
                 {/* Quick Links */}
                 <div className="nr-footer-links">
 
-                    <h3>Quick Links</h3>
+                    <h3>Explore</h3>
 
                     <Link to="/">Home</Link>
                     <Link to="/about">About Us</Link>
@@ -86,17 +91,16 @@ function Footer() {
                     <h3>Get in Touch</h3>
 
                     <p>
-                        Have a question about certificate verification?
-                        Our team is here to help.
+                        Let's connect and grow together.
                     </p>
 
                     <a href="mailto:thenetrider295@gmail.com">
-                        <Mail size={17} />
+                        <Mail size={16} />
                         thenetrider295@gmail.com
                     </a>
 
                     <a href="tel:03339991018">
-                        <Phone size={17} />
+                        <Phone size={16} />
                         03339991018
                     </a>
 
@@ -104,15 +108,15 @@ function Footer() {
                         to="/contact"
                         className="nr-footer-contact-btn"
                     >
-                        Contact Our Team
-                        <ArrowUpRight size={17} />
+                        Contact Us
+                        <ArrowUpRight size={16} />
                     </Link>
 
                 </div>
 
             </div>
 
-            {/* Bottom Bar */}
+            {/* Bottom */}
             <div className="nr-footer-bottom">
 
                 <p>
@@ -121,7 +125,7 @@ function Footer() {
                 </p>
 
                 <p className="nr-footer-bottom-tagline">
-                    Secure Verification. Trusted Recognition.
+                    Learn Today. Lead Tomorrow.
                 </p>
 
             </div>
