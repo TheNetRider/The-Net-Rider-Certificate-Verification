@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+
 import {
     ShieldCheck,
     Search,
@@ -9,7 +10,14 @@ import {
     FileCheck2,
     Globe2,
     BadgeCheck,
-    ChevronRight
+    ChevronRight,
+    BrainCircuit,
+    Code2,
+    Lightbulb,
+    GraduationCap,
+    Network,
+    Sparkles,
+    Rocket
 } from "lucide-react";
 
 import "./Home.css";
@@ -22,54 +30,73 @@ function Home() {
 
             <Navbar />
 
-            {/* HERO SECTION */}
+            {/* ================= HERO SECTION ================= */}
+
             <section className="home-hero">
+
                 <div className="hero-background-circle circle-one"></div>
                 <div className="hero-background-circle circle-two"></div>
                 <div className="hero-background-grid"></div>
 
                 <div className="hero-container">
 
+                    {/* HERO LEFT CONTENT */}
+
                     <div className="hero-content">
 
                         <div className="hero-badge">
-                            <ShieldCheck size={16} />
-                            <span>TRUST. TRANSPARENCY. AUTHENTICITY.</span>
+                            <Sparkles size={15} />
+                            <span>
+                                TECHNOLOGY • INNOVATION • GROWTH
+                            </span>
                         </div>
 
                         <h1>
-                            Every Certificate.
-                            <span> A Trusted Proof.</span>
+                            Building Skills.
+                            <span> Shaping the Future.</span>
                         </h1>
 
                         <p className="hero-description">
-                            Verify academic and professional certificates
-                            with confidence. The Net Rider makes certificate
-                            verification simple, secure and reliable.
+                            Empowering people through technology education,
+                            AI innovation and digital solutions since 2007.
                         </p>
 
                         <div className="hero-buttons">
-                            <Link to="/verify" className="hero-primary-btn">
-                                <Search size={19} />
-                                Verify Your Certificate
+
+                            <Link
+                                to="/about"
+                                className="hero-primary-btn"
+                            >
+                                Explore Our Story
                                 <ArrowRight size={18} />
                             </Link>
 
-                            <Link to="/about" className="hero-secondary-btn">
-                                Discover The Net Rider
+                            <Link
+                                to="/verify"
+                                className="hero-secondary-btn"
+                            >
+                                <ShieldCheck size={18} />
+                                Verify Certificate
                             </Link>
+
                         </div>
 
                         <div className="hero-trust">
+
                             <div className="trust-icon">
-                                <LockKeyhole size={17} />
+                                <CheckCircle2 size={17} />
                             </div>
-                            <span>Secure and reliable verification system</span>
+
+                            <span>
+                                Trusted Technology Education Since 2007
+                            </span>
+
                         </div>
 
                     </div>
 
-                    {/* HERO VISUAL */}
+                    {/* HERO RIGHT VISUAL */}
+
                     <div className="hero-visual">
 
                         <div className="visual-glow"></div>
@@ -78,205 +105,256 @@ function Home() {
                         <div className="certificate-card">
 
                             <div className="certificate-top">
-                                <span className="certificate-label">
-                                    VERIFIED DOCUMENT
-                                </span>
+
+                                <div>
+                                    <span className="certificate-label">
+                                        THE NET RIDER
+                                    </span>
+
+                                    <span className="certificate-sub-label">
+                                        DIGITAL EXCELLENCE
+                                    </span>
+                                </div>
+
+                                <div className="certificate-logo-icon">
+                                    <BrainCircuit size={25} />
+                                </div>
+
                             </div>
 
                             <div className="certificate-divider"></div>
 
                             <div className="certificate-content">
+
                                 <span className="certificate-small">
-                                    CERTIFICATE OF ACHIEVEMENT
+                                    OUR VISION
                                 </span>
 
-                                <h3>Certificate</h3>
+                                <h3>Innovation</h3>
 
                                 <p className="certificate-presented">
-                                    This certificate is awarded to
+                                    Creating opportunities through technology.
                                 </p>
 
-                                <h4>Verified Student</h4>
+                                <h4>Since 2007</h4>
 
                                 <div className="certificate-line"></div>
 
                                 <p className="certificate-course">
-                                    Professional Course Completion
+                                    LEARN • BUILD • INNOVATE
                                 </p>
+
                             </div>
 
                             <div className="certificate-bottom">
+
                                 <div>
-                                    <span>ISSUED BY</span>
-                                    <strong>The Net Rider</strong>
+                                    <span>OUR FOUNDATION</span>
+                                    <strong>Multan, Pakistan</strong>
                                 </div>
 
                                 <div className="certificate-seal">
-                                    <ShieldCheck size={29} />
-                                    <span>AUTHENTIC</span>
+                                    <ShieldCheck size={25} />
                                 </div>
+
                             </div>
 
                             <div className="certificate-verified">
-                                <CheckCircle2 size={17} />
-                                Digitally Verifiable
+                                <CheckCircle2 size={16} />
+                                Innovation You Can Trust
                             </div>
 
                         </div>
 
+                        {/* FLOATING AI CARD */}
+
                         <div className="floating-verified">
+
                             <div className="floating-check">
-                                <CheckCircle2 size={22} />
+                                <BrainCircuit size={21} />
                             </div>
 
                             <div>
-                                <strong>Verified</strong>
-                                <span>Certificate Authentic</span>
+                                <strong>AI Innovation</strong>
+                                <span>Future Focused</span>
                             </div>
+
                         </div>
 
+                        {/* FLOATING EDUCATION CARD */}
+
                         <div className="floating-security">
-                            <ShieldCheck size={23} />
-                            <span>Secure Verification</span>
+
+                            <GraduationCap size={21} />
+                            <span>Knowledge & Growth</span>
+
                         </div>
 
                     </div>
 
                 </div>
+
             </section>
 
-            {/* TRUST STRIP */}
+            {/* ================= TRUST STRIP ================= */}
+
             <section className="trust-strip">
+
                 <div className="trust-strip-container">
 
                     <div className="trust-item">
-                        <ShieldCheck size={23} />
-                        <span>Trusted Verification</span>
+                        <GraduationCap size={23} />
+                        <span>Technology Education</span>
                     </div>
 
                     <div className="trust-item">
-                        <LockKeyhole size={23} />
-                        <span>Secure Access</span>
+                        <BrainCircuit size={23} />
+                        <span>AI Innovation</span>
                     </div>
 
                     <div className="trust-item">
-                        <FileCheck2 size={23} />
-                        <span>Reliable Records</span>
+                        <Code2 size={23} />
+                        <span>Digital Solutions</span>
                     </div>
 
                     <div className="trust-item">
                         <Globe2 size={23} />
-                        <span>Easy Online Access</span>
+                        <span>Global Opportunities</span>
                     </div>
 
                 </div>
+
             </section>
 
-            {/* ABOUT SECTION */}
+            {/* ================= ABOUT SECTION ================= */}
+
             <section className="home-about section-padding">
 
                 <div className="section-heading">
+
                     <span className="section-eyebrow">
                         ABOUT THE NET RIDER
                     </span>
 
                     <h2>
-                        Confidence in Every
-                        <span> Certificate</span>
+                        A Journey of Technology
+                        <span> & Transformation</span>
                     </h2>
 
                     <p>
-                        The Net Rider provides a simple way to check the
-                        authenticity of certificates through a secure
-                        online verification process.
+                        Founded in 2007 by Humayun Khan Babar in Multan,
+                        The Net Rider began with a mission to make practical
+                        IT education accessible. Today, it continues to
+                        embrace innovation through AI, automation and
+                        modern digital technologies.
                     </p>
+
                 </div>
 
                 <div className="about-feature-grid">
 
                     <div className="about-feature-card">
+
                         <div className="feature-icon">
-                            <ShieldCheck size={27} />
+                            <GraduationCap size={27} />
                         </div>
 
-                        <h3>Authenticity</h3>
+                        <h3>Technology Education</h3>
 
                         <p>
-                            Check whether a certificate is genuine and
-                            officially recorded in the system.
+                            Building strong foundations through practical
+                            IT training, hands-on learning and technical
+                            skill development.
                         </p>
+
                     </div>
 
                     <div className="about-feature-card">
+
                         <div className="feature-icon">
-                            <LockKeyhole size={27} />
+                            <BrainCircuit size={27} />
                         </div>
 
-                        <h3>Security</h3>
+                        <h3>AI & Automation</h3>
 
                         <p>
-                            Access certificate information through a
-                            secure and controlled verification process.
+                            Embracing Artificial Intelligence, Generative
+                            AI and automation to create modern digital
+                            opportunities.
                         </p>
+
                     </div>
 
                     <div className="about-feature-card">
+
                         <div className="feature-icon">
-                            <Globe2 size={27} />
+                            <Network size={27} />
                         </div>
 
-                        <h3>Accessibility</h3>
+                        <h3>Digital Innovation</h3>
 
                         <p>
-                            Verify certificate details online without
-                            complicated procedures.
+                            Advancing software solutions, networking and
+                            agency systems to contribute to the evolving
+                            digital ecosystem.
                         </p>
+
                     </div>
 
                 </div>
 
                 <div className="about-more">
+
                     <Link to="/about">
-                        Learn More About Us
+                        Explore Our Story
                         <ChevronRight size={18} />
                     </Link>
+
                 </div>
 
             </section>
 
-            {/* HOW IT WORKS */}
+            {/* ================= OUR JOURNEY ================= */}
+
             <section className="how-it-works section-padding">
 
                 <div className="section-heading">
+
                     <span className="section-eyebrow">
-                        SIMPLE PROCESS
+                        OUR EVOLUTION
                     </span>
 
                     <h2>
-                        How Certificate
-                        <span> Verification Works</span>
+                        Growing Through
+                        <span> Innovation</span>
                     </h2>
 
                     <p>
-                        Verify your certificate in just three simple steps.
+                        From the early days of practical IT training
+                        to the evolving world of Artificial Intelligence.
                     </p>
+
                 </div>
 
                 <div className="steps-grid">
 
                     <div className="step-card">
-                        <div className="step-number">01</div>
+
+                        <div className="step-number">2007</div>
 
                         <div className="step-icon">
-                            <Search size={28} />
+                            <GraduationCap size={28} />
                         </div>
 
-                        <h3>Enter Certificate ID</h3>
+                        <h3>Our Foundation</h3>
 
                         <p>
-                            Enter the unique certificate ID provided
-                            on your certificate.
+                            Founded in 2007 by Humayun Khan Babar,
+                            The Net Rider has grown beyond its roots in Multan,
+                            expanding its technology education and digital services
+                            across multiple locations and international markets.
                         </p>
+
                     </div>
 
                     <div className="step-connector">
@@ -284,18 +362,24 @@ function Home() {
                     </div>
 
                     <div className="step-card">
-                        <div className="step-number">02</div>
+
+                        <div className="step-number">2009</div>
 
                         <div className="step-icon">
-                            <FileCheck2 size={28} />
+                            <Globe2 size={28} />
                         </div>
 
-                        <h3>Verify Information</h3>
+                        <h3>Expanding Horizons</h3>
 
                         <p>
-                            Our system checks the certificate record
-                            against the stored information.
+                            <p>
+                                Expanded training programs to multiple cities,
+                                making quality IT education accessible to more
+                                students and creating new learning opportunities
+                                across Pakistan.
+                            </p>
                         </p>
+
                     </div>
 
                     <div className="step-connector">
@@ -303,25 +387,112 @@ function Home() {
                     </div>
 
                     <div className="step-card">
-                        <div className="step-number">03</div>
+
+                        <div className="step-number">2023</div>
 
                         <div className="step-icon">
-                            <BadgeCheck size={28} />
+                            <BrainCircuit size={28} />
                         </div>
 
-                        <h3>View Verification Result</h3>
+                        <h3>AI Transformation</h3>
 
                         <p>
-                            Get the certificate status and available
-                            certificate details.
+                            Embraced Artificial Intelligence, Generative AI
+                            and automation, expanding into modern digital
+                            solutions and innovative technology services.
                         </p>
+
                     </div>
 
                 </div>
 
             </section>
 
-            {/* CTA SECTION */}
+            {/* ================= CERTIFICATE VERIFICATION ================= */}
+
+            <section className="home-about section-padding">
+
+                <div className="section-heading">
+
+                    <span className="section-eyebrow">
+                        STUDENT ACHIEVEMENT
+                    </span>
+
+                    <h2>
+                        Your Achievement.
+                        <span> Our Recognition.</span>
+                    </h2>
+
+                    <p>
+                        Every learning achievement deserves recognition.
+                        Students can conveniently verify certificates
+                        issued by The Net Rider through our online portal.
+                    </p>
+
+                </div>
+
+                <div className="about-feature-grid">
+
+                    <div className="about-feature-card">
+
+                        <div className="feature-icon">
+                            <FileCheck2 size={27} />
+                        </div>
+
+                        <h3>Official Certificates</h3>
+
+                        <p>
+                            Access verification for certificates
+                            issued by The Net Rider.
+                        </p>
+
+                    </div>
+
+                    <div className="about-feature-card">
+
+                        <div className="feature-icon">
+                            <LockKeyhole size={27} />
+                        </div>
+
+                        <h3>Secure Verification</h3>
+
+                        <p>
+                            Check certificate authenticity through
+                            our online verification system.
+                        </p>
+
+                    </div>
+
+                    <div className="about-feature-card">
+
+                        <div className="feature-icon">
+                            <BadgeCheck size={27} />
+                        </div>
+
+                        <h3>Recognize Your Success</h3>
+
+                        <p>
+                            Let your achievements be verified
+                            with confidence and transparency.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div className="about-more">
+
+                    <Link to="/verify">
+                        Verify Your Certificate
+                        <ChevronRight size={18} />
+                    </Link>
+
+                </div>
+
+            </section>
+
+            {/* ================= CTA SECTION ================= */}
+
             <section className="home-cta-section">
 
                 <div className="cta-decoration cta-circle-one"></div>
@@ -330,24 +501,25 @@ function Home() {
                 <div className="cta-content">
 
                     <div className="cta-icon">
-                        <ShieldCheck size={31} />
+                        <Lightbulb size={31} />
                     </div>
 
-                    <span>YOUR TRUST MATTERS</span>
+                    <span>LEARN • BUILD • INNOVATE • GROW</span>
 
                     <h2>
-                        Have a Certificate?
+                        The Future Is Digital.
                         <br />
-                        Verify It with Confidence.
+                        Let's Build It Together.
                     </h2>
 
                     <p>
-                        Check your certificate authenticity through
-                        The Net Rider's online verification system.
+                        Discover the journey of The Net Rider,
+                        explore our technology-driven vision
+                        and stay connected with our team.
                     </p>
 
-                    <Link to="/verify" className="cta-button">
-                        Verify Certificate Now
+                    <Link to="/contact" className="cta-button">
+                        Connect With Us
                         <ArrowRight size={19} />
                     </Link>
 
